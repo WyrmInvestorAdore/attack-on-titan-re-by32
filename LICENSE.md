@@ -1,4 +1,4 @@
-#  
+#  attack on titan revolution Scripts updated offers the most advanced attack on titan revolution Script, with auto-farm and god mode. Perfect for
 
 
 
